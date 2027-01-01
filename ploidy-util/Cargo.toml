@@ -10,10 +10,10 @@ repository.workspace = true
 keywords.workspace = true
 
 [dependencies]
-base64 = "0.22"
+base64 = "0.23"
 chrono = { version = "0.4", features = ["serde"] }
 http = "1"
-itertools = "0.15"
+itertools = "0.16"
 opentelemetry = { workspace = true, optional = true }
 opentelemetry-http = { workspace = true, optional = true }
 percent-encoding = "2.3"
